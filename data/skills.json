@@ -1,0 +1,289 @@
+{
+  "_meta": {
+    "version": "1.0",
+    "description": "ATS Resume Parser — Skill Knowledge Base",
+    "notes": "Each entry has a canonical name and a list of aliases/variations. All strings are lowercase for matching."
+  },
+  "skills": [
+    {
+      "canonical": "Python",
+      "aliases": ["python", "python3", "python 3", "py"]
+    },
+    {
+      "canonical": "JavaScript",
+      "aliases": ["javascript", "js", "es6", "es2015", "ecmascript", "vanilla js", "vanillajs"]
+    },
+    {
+      "canonical": "TypeScript",
+      "aliases": ["typescript", "ts"]
+    },
+    {
+      "canonical": "Java",
+      "aliases": ["java", "java8", "java 8", "java11", "java 11", "java17", "java 17"]
+    },
+    {
+      "canonical": "C",
+      "aliases": ["c language", "c programming", "ansi c"]
+    },
+    {
+      "canonical": "C++",
+      "aliases": ["c++", "cpp", "c plus plus"]
+    },
+    {
+      "canonical": "C#",
+      "aliases": ["c#", "csharp", "c sharp", "dotnet c#"]
+    },
+    {
+      "canonical": "Go",
+      "aliases": ["go", "golang"]
+    },
+    {
+      "canonical": "Rust",
+      "aliases": ["rust", "rust-lang"]
+    },
+    {
+      "canonical": "Kotlin",
+      "aliases": ["kotlin"]
+    },
+    {
+      "canonical": "Swift",
+      "aliases": ["swift", "swiftui"]
+    },
+    {
+      "canonical": "Ruby",
+      "aliases": ["ruby", "ruby on rails", "rails", "ror"]
+    },
+    {
+      "canonical": "PHP",
+      "aliases": ["php", "php7", "php8", "laravel", "symfony", "codeigniter"]
+    },
+    {
+      "canonical": "Scala",
+      "aliases": ["scala"]
+    },
+    {
+      "canonical": "R",
+      "aliases": [" r ", "r programming", "r language", "rstats"]
+    },
+    {
+      "canonical": "MATLAB",
+      "aliases": ["matlab"]
+    },
+    {
+      "canonical": "Shell Scripting",
+      "aliases": ["shell", "bash", "sh", "zsh", "shell scripting", "bash scripting"]
+    },
+    {
+      "canonical": "SQL",
+      "aliases": ["sql", "mysql", "postgresql", "postgres", "sqlite", "t-sql", "pl/sql", "plsql", "oracle sql"]
+    },
+    {
+      "canonical": "NoSQL",
+      "aliases": ["nosql", "non-relational"]
+    },
+    {
+      "canonical": "React",
+      "aliases": ["react", "react.js", "reactjs", "react js", "react native", "react hooks"]
+    },
+    {
+      "canonical": "Angular",
+      "aliases": ["angular", "angularjs", "angular.js", "angular 2", "angular2+"]
+    },
+    {
+      "canonical": "Vue.js",
+      "aliases": ["vue", "vue.js", "vuejs", "vue js", "nuxt", "nuxt.js"]
+    },
+    {
+      "canonical": "Node.js",
+      "aliases": ["node", "node.js", "nodejs", "node js", "express", "express.js", "expressjs"]
+    },
+    {
+      "canonical": "Next.js",
+      "aliases": ["next", "next.js", "nextjs", "next js"]
+    },
+    {
+      "canonical": "Django",
+      "aliases": ["django", "django rest", "drf", "django rest framework"]
+    },
+    {
+      "canonical": "Flask",
+      "aliases": ["flask", "flask api"]
+    },
+    {
+      "canonical": "FastAPI",
+      "aliases": ["fastapi", "fast api"]
+    },
+    {
+      "canonical": "Spring Boot",
+      "aliases": ["spring", "spring boot", "springboot", "spring mvc", "spring framework"]
+    },
+    {
+      "canonical": "ASP.NET",
+      "aliases": ["asp.net", "asp net", "aspnet", ".net", "dotnet", ".net core", "dotnet core"]
+    },
+    {
+      "canonical": "HTML",
+      "aliases": ["html", "html5", "html 5"]
+    },
+    {
+      "canonical": "CSS",
+      "aliases": ["css", "css3", "css 3", "sass", "scss", "less", "tailwind", "tailwindcss", "bootstrap", "material ui", "mui"]
+    },
+    {
+      "canonical": "GraphQL",
+      "aliases": ["graphql", "graph ql"]
+    },
+    {
+      "canonical": "REST API",
+      "aliases": ["rest", "rest api", "restful", "restful api", "api design", "web api"]
+    },
+    {
+      "canonical": "Machine Learning",
+      "aliases": ["ml", "machine learning", "machine-learning", "supervised learning", "unsupervised learning"]
+    },
+    {
+      "canonical": "Deep Learning",
+      "aliases": ["dl", "deep learning", "deep-learning", "neural networks", "neural network", "cnn", "rnn", "lstm", "transformer"]
+    },
+    {
+      "canonical": "Natural Language Processing",
+      "aliases": ["nlp", "natural language processing", "natural-language processing", "text mining", "text analytics"]
+    },
+    {
+      "canonical": "Computer Vision",
+      "aliases": ["cv", "computer vision", "image processing", "object detection"]
+    },
+    {
+      "canonical": "TensorFlow",
+      "aliases": ["tensorflow", "tensor flow", "tf"]
+    },
+    {
+      "canonical": "PyTorch",
+      "aliases": ["pytorch", "torch", "py torch"]
+    },
+    {
+      "canonical": "Scikit-learn",
+      "aliases": ["sklearn", "scikit-learn", "scikit learn", "scikit"]
+    },
+    {
+      "canonical": "Pandas",
+      "aliases": ["pandas", "pd"]
+    },
+    {
+      "canonical": "NumPy",
+      "aliases": ["numpy", "np", "num py"]
+    },
+    {
+      "canonical": "Matplotlib",
+      "aliases": ["matplotlib", "pyplot", "plt"]
+    },
+    {
+      "canonical": "OpenCV",
+      "aliases": ["opencv", "open cv", "cv2"]
+    },
+    {
+      "canonical": "Hugging Face",
+      "aliases": ["huggingface", "hugging face", "transformers", "hf transformers"]
+    },
+    {
+      "canonical": "LangChain",
+      "aliases": ["langchain", "lang chain"]
+    },
+    {
+      "canonical": "AWS",
+      "aliases": ["aws", "amazon web services", "amazon aws", "ec2", "s3", "lambda", "rds", "cloudfront", "ecs", "eks"]
+    },
+    {
+      "canonical": "Google Cloud",
+      "aliases": ["gcp", "google cloud", "google cloud platform", "bigquery", "cloud run", "gke"]
+    },
+    {
+      "canonical": "Azure",
+      "aliases": ["azure", "microsoft azure", "azure devops", "azure functions"]
+    },
+    {
+      "canonical": "Docker",
+      "aliases": ["docker", "docker compose", "dockerfile", "containerization", "containers"]
+    },
+    {
+      "canonical": "Kubernetes",
+      "aliases": ["kubernetes", "k8s", "kubectl", "helm", "container orchestration"]
+    },
+    {
+      "canonical": "CI/CD",
+      "aliases": ["ci/cd", "cicd", "ci cd", "continuous integration", "continuous deployment", "github actions", "gitlab ci", "jenkins", "circleci", "travis ci"]
+    },
+    {
+      "canonical": "Terraform",
+      "aliases": ["terraform", "infrastructure as code", "iac"]
+    },
+    {
+      "canonical": "Ansible",
+      "aliases": ["ansible", "ansible playbook"]
+    },
+    {
+      "canonical": "Linux",
+      "aliases": ["linux", "ubuntu", "centos", "debian", "red hat", "unix", "posix"]
+    },
+    {
+      "canonical": "Git",
+      "aliases": ["git", "github", "gitlab", "bitbucket", "version control", "svn"]
+    },
+    {
+      "canonical": "MongoDB",
+      "aliases": ["mongodb", "mongo", "mongo db"]
+    },
+    {
+      "canonical": "Redis",
+      "aliases": ["redis", "redis cache", "in-memory cache"]
+    },
+    {
+      "canonical": "Elasticsearch",
+      "aliases": ["elasticsearch", "elastic search", "elk stack", "kibana", "logstash"]
+    },
+    {
+      "canonical": "Kafka",
+      "aliases": ["kafka", "apache kafka", "event streaming"]
+    },
+    {
+      "canonical": "RabbitMQ",
+      "aliases": ["rabbitmq", "rabbit mq", "message queue"]
+    },
+    {
+      "canonical": "Microservices",
+      "aliases": ["microservices", "micro services", "microservice architecture", "soa", "service oriented"]
+    },
+    {
+      "canonical": "Agile",
+      "aliases": ["agile", "scrum", "kanban", "sprint", "jira", "confluence"]
+    },
+    {
+      "canonical": "System Design",
+      "aliases": ["system design", "distributed systems", "scalability", "high availability", "load balancing"]
+    },
+    {
+      "canonical": "Data Structures",
+      "aliases": ["data structures", "algorithms", "dsa", "data structures and algorithms"]
+    },
+    {
+      "canonical": "OOP",
+      "aliases": ["oop", "object oriented", "object-oriented", "object-oriented programming"]
+    },
+    {
+      "canonical": "Figma",
+      "aliases": ["figma", "sketch", "invision", "adobe xd", "ui/ux", "uiux", "ui ux design"]
+    },
+    {
+      "canonical": "Tableau",
+      "aliases": ["tableau", "power bi", "powerbi", "looker", "data visualization", "data viz"]
+    },
+    {
+      "canonical": "Spark",
+      "aliases": ["apache spark", "spark", "pyspark", "databricks"]
+    },
+    {
+      "canonical": "Hadoop",
+      "aliases": ["hadoop", "hdfs", "hive", "mapreduce", "hbase"]
+    }
+  ]
+}
